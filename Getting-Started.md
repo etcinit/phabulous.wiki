@@ -14,7 +14,7 @@ NOTE: It's usually a good idea to have a separate bot user for Phabulous. You ca
 # Obtain a Slack API token
 
 1. Pick a username for your bot (usually `phabulous`).
-2. Go to https://replaceme.slack.com/services/new/bot and create the bot user: {F5117}
+2. Go to https://replaceme.slack.com/services/new/bot and create the bot user.
 3. Set a profile picture (like [this one](https://github.com/etcinit/phabulous/blob/master/resources/avatar.png))
 4. Replace the `slack.username` and `slack.token` keys on the configuration file with the bot's username and token.
 
