@@ -19,7 +19,7 @@ Indirect commands do not require users to directly interact with the bot and are
 
 ## Direct:
 
-Requires talking to the bot through a direct message or mentioning the bot on a channel:
+Requires talking to the bot through a direct message or mentioning the bot on a channel (@phabulous: <command> <arg>):
 
 - **summon Dxxx** (channel): Ask the reviewers of a revision to review a revision.
 - **lookup Dxxx** (channel, DM): Lookup information about a diff.
