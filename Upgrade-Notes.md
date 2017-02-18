@@ -1,3 +1,24 @@
+# 2.4 to 3.0 (alpha)
+
+> **NOTE:** This is a work in progress. Use 2.4 in the meantime.
+
+## New settings
+
+- `server.modules`
+- `slack.enable`
+- `irc.enable`
+- `irc.nick`
+- `irc.hostname`
+- `irc.password`
+- `irc.port`
+- `irc.tls`
+- `core.summon.expandProjects`
+- `core.summon.includeSelf`
+
+## Other changes
+
+- Switched to `goxc` for builds.
+
 # 2.3 to 2.4
 
 ## New settings
