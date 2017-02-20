@@ -4,11 +4,15 @@ Phabulous supports a few commands directly within Slack. You can execute them by
 
 Some commands are available on channels, others on direct messages only.
 
-# Available commands in v2.4
+# Added in v3.0
+
+TODO
+
+# Added in v2.4
 
 - **meme <macro> "upper text" "lower text"**: Creates a meme image using the provided macro and labels and posts it in the room.
 
-# Available commands in v2.2
+# Added in v2.2
 
 ## Indirect:
 
