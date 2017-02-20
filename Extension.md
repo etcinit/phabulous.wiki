@@ -59,4 +59,19 @@ server:
     - extension
 ```
 
+**Step 5:** Add a Slack authentication provider, so your user can link their Phabricator and Slack accounts: https://phabricator.website.cool/auth/.
+
+> **NOTE:** Users should login with the same Slack organization the bot is running on. e.g. If the user links an account from `examplea.slack.com`, and the bot is running on `exampleb.slack.com`, it won't be able to find the account.
+
+## Troubleshooting
+
+### How do I confirm the extension is loaded?
+
+- Go to your instance's Conduit page: https://phabricator.website.cool/conduit/
+- Verify that the following methods are available:
+    - `phabulous.fromslack`
+    - `phabulous.toslack`
+
+![image](https://cloud.githubusercontent.com/assets/1160305/23109006/a6d8b13a-f6c9-11e6-8cf8-0eef14233ecb.png)
+
 [1]: https://secure.phabricator.com/w/changelog/2016.38/
