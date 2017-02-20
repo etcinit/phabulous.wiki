@@ -24,7 +24,7 @@ There are a bunch of new settings available on this release due to the addition 
 ## Other changes
 
 - Switched to `goxc` for cross-platform builds.
-- To use the `extension` module, you will need to enable the following extension on your Phabricator install: https://phabricator.chromabits.com/diffusion/PHPH/. This provides the additional Conduit methods required to enable this functionality.
+- To use the `extension` module, you will need to enable the following extension on your Phabricator install: https://phabricator.chromabits.com/diffusion/PHPH/. This provides the additional Conduit methods required to enable this functionality. See [[Extension]] for instructions on how to enable it.
 
 # 2.3 to 2.4
 
