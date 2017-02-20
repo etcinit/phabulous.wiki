@@ -6,7 +6,14 @@ Some commands are available on channels, others on direct messages only.
 
 # Added in v3.0
 
-TODO
+The `core` module gains the following new commands:
+
+- **modules**: Returns a list of all modules loaded by the bot.
+
+Additionally, the `extension` module gains the following new commands:
+
+- **whoami** (DM, mention): Gets the name of your Phabricator username. Useful for confirming your Slack and Phabricator accounts are linked.
+- **whois <slack|phabricator> <username>** (DM, mention): Gets the name of a Slack user in Phabricator and vice-versa.
 
 # Added in v2.4
 
