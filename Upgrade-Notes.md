@@ -4,20 +4,21 @@
 
 ## New settings
 
-- `server.modules`
-- `slack.enable`
-- `irc.enable`
-- `irc.nick`
-- `irc.hostname`
-- `irc.password`
-- `irc.port`
-- `irc.tls`
-- `core.summon.expandProjects`
-- `core.summon.includeSelf`
+- `server.modules: A list of modules to enable. Modules provide different functionality and commands. This release includes three modules: `core`, `extension`, `dev`.
+- `slack.enable`: Tells the bot whether to enable or disable the Slack connector.
+- `irc.enable`: Tells the bot whether to enable or disable the IRC connector.
+- `irc.nick`: Username to use when connecting to an IRC network.
+- `irc.hostname`: Hostname of the IRC network.
+- `irc.password`: Password to use when connecting to the IRC network.
+- `irc.port`: Port to use when connecting to the IRC network.
+- `irc.tls`: Whether to use TLS or not when connecting to the IRC network.
+- `core.summon.expandProjects`: Whether the bot should query the members of a project assigned to review the revision and include them in the mention message, rather than mentioning the project name.
+- `core.summon.includeSelf`: Whether the bot should include the person requesting review in the list of username in the message.
 
 ## Other changes
 
-- Switched to `goxc` for builds.
+- Switched to `goxc` for cross-platform builds.
+- To use the `extension` module, you will need to enable the following extension on your Phabricator install: https://phabricator.chromabits.com/diffusion/PHPH/. This provides the additional Conduit methods required to enable this functionality.
 
 # 2.3 to 2.4
 
