@@ -1,6 +1,6 @@
 # 2.4 to 3.0 (alpha)
 
-> **NOTE:** This is a work in progress. Use 2.4 in the meantime.
+> **NOTE:** 3.0 is a work in progress. Use 2.4 in the meantime if you are looking for a stable release.
 
 ## New commands
 
