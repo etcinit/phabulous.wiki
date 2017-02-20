@@ -14,9 +14,7 @@ Since Phabulous 3.0, it is possible to have additional integrations between Slac
 
 ## Setup
 
-**Step 1:** Upgrade
-
-- Begin by upgrading your Phabricator instance if it is older than [2016 Week 38][1].
+**Step 1:** Upgrade: Begin by upgrading your Phabricator instance if it is older than [2016 Week 38][1].
 
 **Step 2:** Install the extension
 
