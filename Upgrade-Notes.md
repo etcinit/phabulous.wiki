@@ -2,9 +2,15 @@
 
 > **NOTE:** This is a work in progress. Use 2.4 in the meantime.
 
+## New commands
+
+This release adds a few new commands. Check [[Command Reference | Command-Reference#added-in-v30]] for more information.
+
 ## New settings
 
-- `server.modules: A list of modules to enable. Modules provide different functionality and commands. This release includes three modules: `core`, `extension`, `dev`.
+There are a bunch of new settings available on this release due to the addition of command modules and network connectors:
+
+- `server.modules`: A list of modules to enable. Modules provide different functionality and commands. This release includes three modules: `core`, `extension`, `dev`.
 - `slack.enable`: Tells the bot whether to enable or disable the Slack connector.
 - `irc.enable`: Tells the bot whether to enable or disable the IRC connector.
 - `irc.nick`: Username to use when connecting to an IRC network.
