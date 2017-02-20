@@ -1,4 +1,4 @@
-# Quick start
+## Quick start
 
 You can pull and run the latest versions of Phabulous using a pre-built image stored on [Quay.io](https://quay.io). This might be convenient if you are using a container-based platform or don't want to mess with application binaries.
 
