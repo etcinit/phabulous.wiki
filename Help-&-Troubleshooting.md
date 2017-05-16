@@ -20,7 +20,7 @@ See https://github.com/jacobstr/confer for more information.
 Make sure that the `feed.http-hooks` setting on your Phabricator instance is setup correctly, and that the server can communicate with the Phabulous API. An easy way to test this is using `curl` from the server hosting Phabricator:
 
 ```sh
-curl http://localhost:8086
+curl http://localhost:8085
 ```
 
 The command above should return something like:
